@@ -2,7 +2,7 @@
   "name": "dsh-session-title-on-turnend",
   "version": "0.1.0",
   "description": "每回合回答结束后，用指定模型（默认局域网 Qwen3.8 27B）读整段对话，生成限定字符数的标题并写回会话标题。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "meta": {
     "title": "会话结束自动改标题",
     "description": "每回合回答结束后，用你指定的本地/局域网模型总结整段对话，生成 N 字符以内的标题并替换会话标题。"

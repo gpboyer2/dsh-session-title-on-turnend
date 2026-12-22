@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Cordis](https://img.shields.io/badge/Cordis-plugin-FF6B6B?style=flat-square)
 ![tests](https://img.shields.io/badge/tests-17-brightgreen?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-brightgreen?style=flat-square)
+![license](https://img.shields.io/badge/license-MITNC--1.0-red?style=flat-square)
 
 一个 DeepSeek Harness（DSH）插件。每个回合答完，取该会话的全部人类消息，交给指定模型（本地 Ollama / LM Studio，或局域网那台 Qwen）总结，按字符数截断，写回会话标题。
 
@@ -138,4 +138,4 @@ node --test test/*.test.mjs
 
 ## 许可证
 
-[MIT](LICENSE)
+MITNC-1.0（MIT + NO CLAUDE）—— 见 [LICENSE](LICENSE)。

@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Cordis](https://img.shields.io/badge/Cordis-plugin-FF6B6B?style=flat-square)
 ![tests](https://img.shields.io/badge/tests-17-brightgreen?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-brightgreen?style=flat-square)
+![license](https://img.shields.io/badge/license-MITNC--1.0-red?style=flat-square)
 
 A DeepSeek Harness (DSH) plugin. After every turn ends, it takes all human messages in that session, hands them to a configured model (local Ollama / LM Studio, or the Qwen box on the LAN) to summarize, truncates the result by character count, and writes it back as the session title.
 
@@ -138,4 +138,4 @@ node --test test/*.test.mjs
 
 ## License
 
-[MIT](LICENSE)
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).
